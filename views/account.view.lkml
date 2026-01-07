@@ -1,3 +1,23 @@
+explore: account_pdt {}
+view: account_pdt {
+  derived_table: {
+    sql: SELECT * FROM orders;;
+    persist_for: "6 hours"
+  }
+
+  dimension: id {}
+}
+
+explore: account_pdt_2 {}
+view: account_pdt_2 {
+  derived_table: {
+    sql: SELECT * FROM orders;;
+    persist_for: "6 hours"
+  }
+
+  dimension: id {}
+}
+
 # The name of this view in Looker is "Account"
 view: account {
   # The sql_table_name parameter indicates the underlying database table
